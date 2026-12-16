@@ -458,6 +458,11 @@ This work presents a detailed survey on generation and detection tasks about fac
 ### Forgery Detection
 |Year|Venue|Category|Paper Title|Code|
 |:-:|:-:|:-:|-|-|
+|2026|NeurIPS|Benchmark|[SynthForensics: Benchmarking and Evaluating People-Centric Synthetic Video Deepfakes](https://arxiv.org/abs/2602.04939)|[Code](https://github.com/rorobertostring/SynthForensics)|
+|2025|IJCNN|Attribution|[WILD: a new in-the-Wild Image Linkage Dataset for synthetic image attribution](https://doi.org/10.1109/IJCNN64981.2025.11227289)|[Dataset](https://www.kaggle.com/datasets/pietrob92/wild-in-the-wild-image-linkage-dataset)|
+|2025|ACM MM|Adversarial|[Adversarial Attacks on Deepfake Detectors: A Challenge in the Era of AI-Generated Media (AADD-2025)](https://doi.org/10.1145/3746027.3761983)|[Code](https://github.com/mfs-iplab/aadd-2025)|
+|2025|HBET|Human Perception|[A (Mid)journey Through Reality: Assessing Accuracy, Impostor Bias, and Automation Bias in Human Detection of AI-Generated Images](https://doi.org/10.1155/hbe2/9977058)|[Code](https://github.com/mirkocasu/a-mid-journey-through-reality)|
+|2024|FSIDI|Forensics|[GenAI mirage: The impostor bias and the deepfake detection challenge in the era of artificial illusions](https://doi.org/10.1016/j.fsidi.2024.301795)|-|
 |2026|WACV|Space Domain|[Deepfake Detection that Generalizes Across Benchmarks](https://arxiv.org/abs/2508.06248)|[Code](https://github.com/yermandy/GenD)|
 |2025|arXiv|Multi-Modal|[Unlocking the Hidden Potential of CLIP in Generalizable Deepfake Detection](https://arxiv.org/abs/2503.19683)|[Code](https://github.com/yermandy/deepfake-detection)|
 |2025|arXiv|Space Domain|[From Specificity to Generality: Revisiting Generalizable Artifacts in Detecting Face Deepfakes](https://arxiv.org/abs/2504.04827)|-|
